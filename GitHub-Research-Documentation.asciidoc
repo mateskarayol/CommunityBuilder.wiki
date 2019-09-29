@@ -35,7 +35,7 @@ a. Creating repository
 
    $git init
 
-b. Checking the status - If there is untracked file in the project, you will see these files, you have to add these files to version control system in order to track the changes on them. 
+b. Checking the status - If there is untracked file in the project, you will see these files, you have to add these files to version control system in order to track the changes on them. This command show all changed and newly added files in a categorized way as Staged, Unstaged, Untracked.
 
    $git status
 
@@ -44,15 +44,37 @@ c. Adding files to version control
    $git add -A
    -A means all untracked files.
 
-d. Comiting the files into local repository
+d. Commiting the files into local repository
 
    $git commit -m "Initialize repository"
+   Options
+   -m : It indicates commit message.
+   -a : It means that this commit will be executed for the files already added into repository and newly generated 
+        files will not be committed. This option commits Unstaged file but Untracked (new) files are not 
+        committed. It is used to skip git add command.
+
+
+e. In order to see the log related to the commit, the command would be helpful below.
+
+   $git log
+
+f. Viewing differences
+
+   $git diff            : show the changes on the files which is currently unstaged status.
+   $git diff --staged   : show the changes on the files which is currently staged status. 
+   
+ 
 
 
 
 File Stages On Git Version Control System
 
+Untracked / Unstaged -> GIT ADD -> Staged -> GIT COMMIT -> Local Repository -> GIT PUSH -> Remote Repository
 
+* When the file is firstly created, it is evaluated as Untracked.
+* When untracked file is added via git add command, this file is evaluated as Staged.
+* Staged files could be committed via git commit command, others not. 
+* When Staged file is changed, this file is evaluated as Unstaged. The changes on these files could be seen via git diff command. 
 
 
 ## 2- Backing up and sharing
