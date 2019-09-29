@@ -47,16 +47,21 @@ c. Adding files to version control
 d. Commiting the files into local repository
 
    $git commit -m "Initialize repository"
+
    Options
    -m : It indicates commit message.
    -a : It means that this commit will be executed for the files already added into repository and newly generated 
         files will not be committed. This option commits Unstaged file but Untracked (new) files are not 
         committed. It is used to skip git add command.
+    To use both parameters at the same time use -am.
+   --amend : It is used to change the last commit message after the commit is executed.
 
 
 e. In order to see the log related to the commit, the command would be helpful below.
 
    $git log
+   Option
+   -p : It shows the full details related to the each commit log. 
 
 f. Viewing differences
 
@@ -64,10 +69,7 @@ f. Viewing differences
    $git diff --staged   : show the changes on the files which is currently staged status. 
    
  
-
-
-
-File Stages On Git Version Control System
+### File Stages On Git Version Control System
 
 Untracked / Unstaged -> GIT ADD -> Staged -> GIT COMMIT -> Local Repository -> GIT PUSH -> Remote Repository
 
@@ -79,7 +81,13 @@ Untracked / Unstaged -> GIT ADD -> Staged -> GIT COMMIT -> Local Repository -> G
 
 ## 2- Backing up and sharing
 
-Details
+Firstly, create a repository on Github and then the project could be saved to this repository via command below.
+
+    $git remote add origin https://github...
+    $git push -u origin master
+    
+    Options 
+    -u : It makes the repository upstream repo, so all the changes could be get via git pull command.
 
 ## 3- Intermatiate workflow
 
