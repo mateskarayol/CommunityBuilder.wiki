@@ -78,7 +78,6 @@ Untracked / Unstaged -> GIT ADD -> Staged -> GIT COMMIT -> Local Repository -> G
 * Staged files could be committed via git commit command, others not. 
 * When Staged file is changed, this file is evaluated as Unstaged. The changes on these files could be seen via git diff command. 
 
-
 ## 2- Backing up and sharing
 
 Firstly, create a repository on Github and then the project could be saved to this repository via command below.
@@ -89,11 +88,7 @@ Firstly, create a repository on Github and then the project could be saved to th
     Options 
     -u : It makes the repository upstream repo, so all the changes could be get via git pull command.
 
-## 3- Intermatiate workflow
-
-Details will be explained on this session.
-
-## 4- Collaborating 
+## 3- Collaborating 
 
 There are two ways to collaborate on github. 
 
@@ -113,9 +108,26 @@ Creating a fork is making a copy of another project. New copy could be used a st
    4. Make the origin repository upstream for your clone. 
       Go to your clone folder and see the current configured remote repository via $git remote -v command.
       Add new upstream via command $ git remote add upstream https:// {original repository url}
-   5. 
+   5. In order to verify that, the origin repository is configured as upstream, run $git remote -v command again and see that your local copy is indicated as origin and the original repository is indicated as upstream.
 
+### Syncing Fork
 
-## 5- Advanced setup
+In order to keep up with the changes on the original repository, the local one should be syncrhnoized. 
 
-Details
+   1. In command line, go to ypur local copy directory.
+   2. Fetch the changes in origin repository via command $git fetch upstream
+   3. Checkout your fork's master branch via command $git checkout master
+   4. Merge the changes comes from origin to your fork's master copy via command $git merge upstream/master
+      With this command, the local changes will not be lost and master branch of your fork will be synchronized with 
+      origin. Besides, if local branch has no difference from the fork's master, git will perform a fast forward and so 
+      the local copy will be synchronized also.
+   5. In order to keep your fork in github synchronized, after these operations the changes on the local fork master 
+      should be pushed.
+
+### Pull Requests
+
+Details will be explained on this session.
+
+## 4- Advanced setup
+
+Details will be explained on this session.
