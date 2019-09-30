@@ -146,5 +146,11 @@ In order to keep up with the changes on the original repository, the local one s
 
 ### Pull Requests
 
+If the changes are ready to push the repository, a pull request is created and after that the changes on it could be evaluated by the collaborators on the same repository. 
+
+### Creating Pull Requests
+
+
+
 Details will be explained on this session.
 
