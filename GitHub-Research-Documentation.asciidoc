@@ -104,23 +104,45 @@ Creating a fork is making a copy of another project. New copy could be used a st
 
    1. Find a repository to fork.
    2. Click Fork button at the top of the repository. Now, the new repository will be on github.
-   3. Clone the forked repository by using $git clone https://...
+   3. Clone the forked repository by using the command below.
+
+      $git clone https://...
+
    4. Make the origin repository upstream for your clone. 
-      Go to your clone folder and see the current configured remote repository via $git remote -v command.
-      Add new upstream via command $ git remote add upstream https:// {original repository url}
-   5. In order to verify that, the origin repository is configured as upstream, run $git remote -v command again and see that your local copy is indicated as origin and the original repository is indicated as upstream.
+      Go to your clone folder and see the current configured remote repository via the command below.
+
+      $git remote -v
+
+      Add new upstream via  the command below.
+
+      $ git remote add upstream https:// {original repository url}
+
+   5. In order to verify that, the origin repository is configured as upstream, run the command below  again and see that 
+      your local copy is indicated as origin and the original repository is indicated as upstream.
+
+      $git remote -v
 
 ### Syncing Fork
 
 In order to keep up with the changes on the original repository, the local one should be syncrhnoized. 
 
    1. In command line, go to ypur local copy directory.
-   2. Fetch the changes in origin repository via command $git fetch upstream
-   3. Checkout your fork's master branch via command $git checkout master
-   4. Merge the changes comes from origin to your fork's master copy via command $git merge upstream/master
+   2. Fetch the changes in origin repository via command below.
+
+      $git fetch upstream
+
+   3. Checkout your fork's master branch via command below.
+
+      $git checkout master
+
+   4. Merge the changes comes from origin to your fork's master copy via command below.
+
+      $git merge upstream/master
+
       With this command, the local changes will not be lost and master branch of your fork will be synchronized with 
       origin. Besides, if local branch has no difference from the fork's master, git will perform a fast forward and so 
       the local copy will be synchronized also.
+
    5. In order to keep your fork in github synchronized, after these operations the changes on the local fork master 
       should be pushed.
 
