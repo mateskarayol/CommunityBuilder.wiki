@@ -19,24 +19,26 @@ Wikidataquery provides an interface to reac the wikidata also.
 
 wiki query link : https://query.wikidata.org/
 
-### sample query 
+### sample query
 
---Humans without children
-SELECT ?human ?humanLabel 
-WHERE
-{
-  ?human wdt:P31 wd:Q5 .         #find humans
-  ?human p:P40 ?childStatement . #with at least one P40 (child) statement
-  ?childStatement rdf:type wdno:P40 .   #where the P40 (child) statement is defined to be "no value"
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en" . }
-}
+    --Humans without children
+    SELECT ?human ?humanLabel 
+    WHERE
+    {
+     ?human wdt:P31 wd:Q5 .         #find humans
+     ?human p:P40 ?childStatement . #with at least one P40 (child) statement
+     ?childStatement rdf:type wdno:P40 .   #where the P40 (child) statement is defined to be "no value"
+     SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en" . }
+    }
+
 
 ### sample response
 
-[{"human":"http://www.wikidata.org/entity/Q5928","humanLabel":"Jimi Hendrix"},{"human":"http://www.wikidata.org/entity/Q41418","humanLabel":"Petras Jonaitis Mangirdaitis"},{"human":"http://www.wikidata.org/entity/Q47899","humanLabel":"Paris Hilton"},{"human":"http://www.wikidata.org/entity/Q81833","humanLabel":"I. Alfonso"},{"human":"http://www.wikidata.org/entity/Q83331","humanLabel":"Louis de Broglie"},{"human":"http://www.wikidata.org/entity/Q151781","humanLabel":"VI. İvan"},{"human":"http://www.wikidata.org/entity/Q230525","humanLabel":"Go-Sakuramachi"},{"human":"http://www.wikidata.org/entity/Q270460","humanLabel":"Olga Rozanova"},{"human":"http://www.wikidata.org/entity/Q334644","humanLabel":"Buretsu"},{"human":"http://www.wikidata.org/entity/Q374020","humanLabel":"Shijō"},{"human":"http://www.wikidata.org/entity/Q443419","humanLabel":"Valentin de Ratibor"},{"human":"http://www.wikidata.org/entity/Q1406925","humanLabel":"Cécile Sorel"},{"human":"http://www.wikidata.org/entity/Q1732149","humanLabel":"Karl Leopold Belderbusch"},...]
+    [{"human":"http://www.wikidata.org/entity/Q5928","humanLabel":"Jimi Hendrix"}, 
+    {"human":"http://www.wikidata.org/entity/Q41418","humanLabel":"Petras Jonaitis Mangirdaitis"}, 
+    {"human":"http://www.wikidata.org/entity/Q47899","humanLabel":"Paris Hilton"}, 
+    {"human":"http://www.wikidata.org/entity/Q81833","humanLabel":"I. Alfo },...]
 
 
 In wikidata query, api provides backend or front end code blocks also in different languages in the code button of the response tab. 
-
-
-
+ 
