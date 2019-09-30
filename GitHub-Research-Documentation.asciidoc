@@ -135,13 +135,12 @@ In order to keep up with the changes on the original repository, the local one s
 
       $git checkout master
 
-   4. Merge the changes comes from origin to your fork's master copy via command below.
+   4. Merge the changes comes from origin to your fork's master copy via command below.With this command, the local 
+      changes will not be lost and master branch of your fork will be synchronized with origin. Besides, if local branch 
+      has no difference from the fork's master, git will perform a fast forward and so the local copy will be synchronized 
+      also.
 
       $git merge upstream/master
-
-   With this command, the local changes will not be lost and master branch of your fork will be synchronized with 
-   origin. Besides, if local branch has no difference from the fork's master, git will perform a fast forward and so 
-   the local copy will be synchronized also.
 
    5. In order to keep your fork in github synchronized, after these operations the changes on the local fork master 
       should be pushed.
