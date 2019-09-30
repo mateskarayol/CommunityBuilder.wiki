@@ -91,11 +91,30 @@ Firstly, create a repository on Github and then the project could be saved to th
 
 ## 3- Intermatiate workflow
 
-Details
+Details will be explained on this session.
 
 ## 4- Collaborating 
 
-Details
+There are two ways to collaborate on github. 
+
+### Shared Repository 
+People can contributed with different access rights. 
+
+### Fork and Pull
+With this model, each developer could fork the code repository and they have all distinct repository at their accounts and full access on them. New requests or bugs could be fixed in this personal repository and then could be send to original repository via pull request. After pull request, repository managers can make code review before merge. 
+
+### Forking Repository
+
+Creating a fork is making a copy of another project. New copy could be used a starting point of a new project or could be used to make a contribute to the original one. Fork will be the bridge to send pull request for new developments on the local personal copy. 
+
+   1. Find a repository to fork.
+   2. Click Fork button at the top of the repository. Now, the new repository will be on github.
+   3. Clone the forked repository by using $git clone https://...
+   4. Make the origin repository upstream for your clone. 
+      Go to your clone folder and see the current configured remote repository via $git remote -v command.
+      Add new upstream via command $ git remote add upstream https:// {original repository url}
+   5. 
+
 
 ## 5- Advanced setup
 
