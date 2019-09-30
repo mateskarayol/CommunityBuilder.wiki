@@ -1,1 +1,1 @@
-sidebar
+This page is designed to make documentation of repositories.
