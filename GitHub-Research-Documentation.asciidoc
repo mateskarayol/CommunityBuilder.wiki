@@ -113,7 +113,7 @@ Creating a fork is making a copy of another project. New copy could be used a st
 
       $git remote -v
 
-      Add new upstream via  the command below.
+  Add new upstream via  the command below.
 
       $ git remote add upstream https:// {original repository url}
 
@@ -139,9 +139,9 @@ In order to keep up with the changes on the original repository, the local one s
 
       $git merge upstream/master
 
-      With this command, the local changes will not be lost and master branch of your fork will be synchronized with 
-      origin. Besides, if local branch has no difference from the fork's master, git will perform a fast forward and so 
-      the local copy will be synchronized also.
+   With this command, the local changes will not be lost and master branch of your fork will be synchronized with 
+   origin. Besides, if local branch has no difference from the fork's master, git will perform a fast forward and so 
+   the local copy will be synchronized also.
 
    5. In order to keep your fork in github synchronized, after these operations the changes on the local fork master 
       should be pushed.
