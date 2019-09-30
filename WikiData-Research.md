@@ -19,7 +19,7 @@ Wikidataquery provides an interface to reac the wikidata also.
 
 wiki query link : https://query.wikidata.org/
 
-### sample query
+### Sample Query
 
     --Humans without children
     SELECT ?human ?humanLabel 
@@ -32,7 +32,7 @@ wiki query link : https://query.wikidata.org/
     }
 
 
-### sample response
+### Sample Response
 
     [{"human":"http://www.wikidata.org/entity/Q5928","humanLabel":"Jimi Hendrix"}, 
     {"human":"http://www.wikidata.org/entity/Q41418","humanLabel":"Petras Jonaitis Mangirdaitis"}, 
