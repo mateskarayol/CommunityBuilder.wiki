@@ -8,11 +8,11 @@
 
 [Define community specific data 1 ](https://drive.google.com/open?id=1VotaahwyEz2N8H0Fs_yJcRG8TWy0RG3F) 
 
-[Define community specific data 2](https://drive.google.com/open?id=1tdBD6iCYFj4kKzmeL1ZvUuIWYOwlo4WA)
+[Define community specific data 2](https://drive.google.com/open?id=18qrRlK0S4Oi9bUmBY1PPogIM9TCtVvvn)
 
 [Community page](https://drive.google.com/open?id=1-MBOR3xLIn6QfSx5zI4kNQTqewE1irbw)
 
-[Sample post ](https://drive.google.com/open?id=1QlqyIq4m3OYJdfQVuz8f9e9Fs1pqb3lS)
+[Sample post ](https://drive.google.com/open?id=1O5OcuemETcXITSpLJss8hInObdUwWjMn)
 
 
 
