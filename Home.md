@@ -1,1 +1,1 @@
-Welcome to the software-development-practice wiki!
+Welcome to the Community Builder Project wiki!
