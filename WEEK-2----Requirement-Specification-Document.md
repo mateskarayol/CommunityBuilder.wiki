@@ -1,6 +1,6 @@
 # Community Builder Project User GUI Mockups
 
-[Homepage](https://drive.google.com/open?id=1oMIfanIrP6pHQpjM8Xug6HDg3T8v2NC3) : 
+[Homepage](https://drive.google.com/open?id=1oMIfanIrP6pHQpjM8Xug6HDg3T8v2NC3) 
 
 [List communities](https://drive.google.com/open?id=16CMNcnEyki33vcXVRLBEBDjKxSKzx5nc)
 
