@@ -1,7 +1,18 @@
 # Community Builder Project User GUI Mockups
 
-![Homepage](https://drive.google.com/open?id=1oMIfanIrP6pHQpjM8Xug6HDg3T8v2NC3)
+[Homepage](https://drive.google.com/open?id=1oMIfanIrP6pHQpjM8Xug6HDg3T8v2NC3) : 
 
+[List communities](https://drive.google.com/open?id=16CMNcnEyki33vcXVRLBEBDjKxSKzx5nc)
+
+[Create community](https://drive.google.com/open?id=1ZGqitc_PBpjVh9UzXRQYRWrhAOjRnAuZ) 
+
+[Define community specific data 1 ](https://drive.google.com/open?id=1VotaahwyEz2N8H0Fs_yJcRG8TWy0RG3F) 
+
+[Define community specific data 2](https://drive.google.com/open?id=1tdBD6iCYFj4kKzmeL1ZvUuIWYOwlo4WA)
+
+[Community page](https://drive.google.com/open?id=1-MBOR3xLIn6QfSx5zI4kNQTqewE1irbw)
+
+[Sample post ](https://drive.google.com/open?id=1QlqyIq4m3OYJdfQVuz8f9e9Fs1pqb3lS)
 
 
 
