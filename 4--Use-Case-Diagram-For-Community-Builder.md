@@ -1,1 +1,1 @@
-Use Case Diagram For Community Builder![Use Case Diagram For Community Builder](https://drive.google.com/open?id=1DgCOsaNqpACM-t73TaSw-Fr26h8DYGKK)
+![Community Builder Use Case Diagram](https://drive.google.com/uc?export=view&id=1DgCOsaNqpACM-t73TaSw-Fr26h8DYGKK)
