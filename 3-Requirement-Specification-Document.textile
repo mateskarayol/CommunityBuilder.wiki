@@ -1,0 +1,30 @@
+_*Community Builder  Project Requirement Specification*_
+
+|_*1.*_|_*Homepage and User Login*_|_*Category*_|
+|1.1|System should serve a home page to enable users search a community and create a new community and create a membership.|Functional|
+|1.2|System should enable user to sign up via membership page by providing some detailed information about themselves.|Functional|
+|1.3|System should enable log  in users to login via username and password.|Functional|
+|1.4|System should serve all users a timeline page that shows the new posts from attended communities.|Functional|
+|1.5|System should enable logged out users in a secure way.|Non-functional|
+|1.6|System should provide continuous access to system and community data.|Non-functional|
+|_*2.*_|_*Community Operations*_|_*Category*_|
+|2.1|System should serve a home page to enable users search a community and to create a new community.|Functional|
+|2.2|System should enable users to search community via keywords and provides general information about communities in list.|Functional|
+|2.3|System categorizes members in the parts like community builder, community attender and user.|Functional|
+|_*3.*_|_*User Rights*_|_*Category*_|
+|3.1|System should provide different user types and operations for community builder, community attender and users.|Functional|
+|3.2|System should provides users’ operations for community attenders and community builders, and  provides community attenders’ operations for community builders.|Functional|
+|3.3|System should mark user as a community builder for the communities s/he build.|Functional|
+|_*4.*_|_*Community Creation*_|_*Category*_|
+|4.1|System should force community builders to define community name, community definition and community post types in creation. |Functional|
+|4.2|System should force community builders to define data types for the defined community specific post in community creation.|Functional|
+|4.3|System should enable community builders to remove any comment on the posts.|Functional|
+|4.4|System should enable community builders to ban and remove ban on community attendee.|Functional|
+|_*5.*_|_*Post Creation*_|_*Category*_|
+|5.1|System should enable community builders to remove any post from community.|Functional|
+|5.2|System should enable community attenders to create new post types on communities.|Functional|
+|5.3|System should enable community attenders to add new field on predefined post types as not required.|Functional|
+|5.4|System should enable community attenders to create new posts  on and remove their posts from community.|Functional|
+|5.5|System should enable users to attend communities to be community attender.|Functional|
+|5.6|System should enable users to send like and remove likes on all posts.|Functional|
+|5.7|System should enable users to comment and remove or update comment ( for their comments )  on all posts.|Functional|
